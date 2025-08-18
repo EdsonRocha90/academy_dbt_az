@@ -1,0 +1,101 @@
+sources:
+  - name: northwind
+    database: dbt_az
+    schema: RAW_NORTHWIND
+    tables:
+      - name: PRODUCTS
+        description: Tabela bruta com informacoes de produtos.
+        columns:
+          - name: id 
+            data_tests:
+              - not_null
+              - unique
+      - name: CATEGORY
+        description: Tabela bruta com informacoes de categorias do produto.
+        columns:
+          - name: id
+            data_tests:
+              - not_null
+              - unique
+
+      - name: ORDERS
+        description: Tabale bruta com as inforações de pedidos
+
+      - name: ORDER_DETAILS
+        description: Tabela bruta com as informações de pedidos detalhes
+
+      - name: customers
+        columns:
+          - name: id
+          - name: companyname
+          - name: contactname
+          - name: contacttitle
+          - name: address
+          - name: city
+          - name: region
+          - name: postalcode
+          - name: country
+          - name: phone
+          - name: fax
+
+      - name: employee_territories
+        columns:
+          - name: id
+          - name: employeeid
+          - name: territoryid
+
+      - name: employees
+        columns:
+          - name: id
+          - name: lastname
+          - name: firstname
+          - name: title
+          - name: titleofcourtesy
+          - name: birthdate
+          - name: hiredate
+          - name: address
+          - name: city
+          - name: region
+          - name: postalcode
+          - name: country
+          - name: homephone
+          - name: extension
+          - name: photo
+          - name: notes
+          - name: reportsto
+          - name: photopath
+
+      - name: products
+        columns:
+          - name: id
+          - name: productname
+          - name: supplierid
+          - name: categoryid
+          - name: quantityperunit
+
+      - name: shippers
+        columns:
+          - name: id
+          - name: companyname
+          - name: phone
+
+      - name: suppliers
+        columns:
+          - name: id
+          - name: companyname
+          - name: contactname
+          - name: contacttitle
+          - name: address
+          - name: city
+          - name: region
+          - name: postalcode
+          - name: country
+          - name: phone
+          - name: fax
+          - name: homepage
+
+      - name: territories
+        columns:
+          - name: id
+          - name: territorydescription
+          - name: regionid

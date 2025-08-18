@@ -1,0 +1,7 @@
+sources:
+  - name: schema_pessoal
+    database: dbt_az
+    schema: DBT_ESROCHA
+    tables:
+      - name: RAW_PRODUTOS
+      - name: RAW_PEDIDOS
