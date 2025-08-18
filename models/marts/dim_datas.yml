@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: dim_datas
+    description: ""
+    columns:
+      - name: data
+        data_type: date
+        description: ""
+
+      - name: dia
+        data_type: number
+        description: ""
+
+      - name: mes
+        data_type: number
+        description: ""
+
+      - name: ano
+        data_type: number
+        description: ""
+
+      - name: dia_da_semana
+        data_type: number
+        description: ""
+
+      - name: flag_final_de_semana
+        data_type: varchar
+        description: ""
